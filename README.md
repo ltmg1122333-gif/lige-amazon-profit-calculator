@@ -1,5 +1,7 @@
 # 跨境长安李哥 · 亚马逊利润速算
 
+## Cross-Border Lige · Amazon Profit Calculator
+
 FBA/FBM 利润、佣金、广告保本一页算清。
 
 打开 `index.html` 即可使用，无需安装。
